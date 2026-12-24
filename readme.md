@@ -274,4 +274,4 @@ DMart Sales Analytics Project
 
 ## Note
 
-This project demonstrates an end-to-end sales analytics workflow for business intelligence, data processing and management reporting. The implementation is based on the available dataset and the original business requirements.
+This project demonstrates an end-to-end sales analytics workflow for business intelligence, data processing and management reporting. The implementation is based on the available dataset and the original business requirements.<<<<<<<
