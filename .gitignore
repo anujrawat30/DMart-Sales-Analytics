@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Credentials
+.env
+
+# Logs
+logs/
+*.log
+
+# Raw business data
+data/raw/*
+
+# Processed business data
+data/processed/*
+
+# Temporary Excel files
+~$*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated analysis reports
+reports/*.csv
